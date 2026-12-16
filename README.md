@@ -51,6 +51,8 @@ This shader was made for putting on focus objects of the scene like the pucks yo
 This shader is done by getting the diffuse dot product but modify the value by multiplying by the number of light bands needed and then rounding to a whole number.
 A texture was also applied to give the stadium a rougher look even if the light was cartoonish
 
+<img width="566" height="459" alt="image" src="https://github.com/user-attachments/assets/c9ce8c16-4a42-4487-b371-f64de8ec0323" />
+
 <img width="534" height="205" alt="image" src="https://github.com/user-attachments/assets/e6cb220f-9676-43a9-b085-44341a2f42ae" />
 
 <img width="662" height="220" alt="image" src="https://github.com/user-attachments/assets/e1628c16-0468-4ada-b803-4eeb1ef7b1a4" />
