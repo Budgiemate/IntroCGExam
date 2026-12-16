@@ -1,5 +1,9 @@
 **Intro to CG Exam**
 
+**Controls**
+Space to shoot
+WASD to move
+
 **References and Citations**
 Water normal map used from https://www.cadhatch.com/seamless-water-textures 
 Ice Texture used from https://www.magnific.com/free-photos-vectors/seamless-ice-texture 
